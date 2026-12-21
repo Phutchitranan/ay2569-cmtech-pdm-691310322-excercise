@@ -238,6 +238,7 @@ function drawImage(rate, planNow, planLate, message) {
   ctx.fillText(message, 40, 430);
 }
 
+
 // ส่วนที่ 9 บันทึกรูป png
 btnSave.addEventListener("click", function () {
   const link = document.createElement("a");        // สร้างลิงก์ขึ้นมาใหม่
